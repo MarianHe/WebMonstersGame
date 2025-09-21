@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>WebMonstersGame</title>
+    <script src="js/WebMonstersGame.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <section id="select-monster">
+        <h1 class="title">MONSTERS ⚡🔥💧🍃</h1>
+        <h2 class="subtitle">Choose your creature</h2>
+
+        <div class="cards">
+
+            <input type="radio" name="monster" id="plantmonster" />
+            <label class="monster-card" for="plantmonster">
+                <img src="assets/plantmonster.png" alt="PlantMonster">
+                <p>PlantMonster</p>
+            </label>
+
+            <input type="radio" name="monster" id="aquamonster" />
+            <label class="monster-card" for="aquamonster">
+                <img src="assets/aquamonster.png" alt="AquaMonster">
+                <p>AquaMonster</p>
+            </label>
+
+            <input type="radio" name="monster" id="firemonster" />
+            <label class="monster-card" for="firemonster">
+                <img src="assets/firemonster.png" alt="FireMonster">
+                <p>FireMonster</p>
+            </label>
+        </div>
+
+        <button id="select-button">Select</button>
+    </section>
+
+    <section id="select-attack">
+        <h2>Choose your attack:</h2>
+        <p>
+            Your monster <span id="player-monster"></span> has
+            <span id="player-lives">3</span> lives
+        </p>
+        <p>
+            The enemy monster <span id="enemy-monster"></span> has
+            <span id="enemy-lives">3</span> lives
+        </p>
+
+        <div class="attacks">
+            <button id="fire-button" class="attack-button fire">🔥 Fire</button>
+            <button id="water-button" class="attack-button water">💧 Water</button>
+            <button id="earth-button" class="attack-button earth">🍃 Earth</button>
+        </div>
+    </section>
+
+    <section id="messages" class="messages">
+    </section>
+
+    <section id="restart" class="restart">
+        <button id="restart-button" class="restart-button">🔄 Restart</button>
+    </section>
+
+</body>
+</html>
